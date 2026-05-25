@@ -1,0 +1,117 @@
+%------------------------------------------------
+\section{Modelo físico ideal}
+%------------------------------------------------
+
+\begin{frame}{Modelo físico ideal}
+
+\begin{block}{Problema elastostático}
+\begin{itemize}
+\item Sólido com domínio \domain\ e contorno \boundary
+\pause
+\item Material
+\begin{itemize}
+\item Contínuo
+\item Homogêneo
+\item Isótropo
+\item Perfeitamente elástico
+\end{itemize}
+\pause
+\item Forças externas estaticamente aplicadas
+\begin{itemize}
+\item Forças de volume ($b_i$ em \domain)
+\item Forças de superfície ($t_i$ em $\boundary_t\subset\boundary$)
+\end{itemize}
+\pause
+\item Pequenos deslocamentos ($u_i$) e pequenas deformações ($\epsilon_{ij}$)
+\end{itemize}
+\end{block}
+
+\end{frame}
+%------------------------------------------------
+
+%------------------------------------------------
+\section{Modelo matemático}
+%------------------------------------------------
+
+\begin{frame}[shrink=15]{Modelo matemático}
+
+\begin{block}{Problema elastostático}
+\begin{itemize}
+\item<1-> Equações de equilíbrio estático
+\only<1>{
+\footnotesize
+\begin{align*}
+\dpd{\sigma_{11}}{x_1}+\dpd{\sigma_{21}}{x_2}+\dpd{\sigma_{31}}{x_3}+b_1&=0\\
+\dpd{\sigma_{12}}{x_1}+\dpd{\sigma_{22}}{x_2}+\dpd{\sigma_{32}}{x_3}+b_2&=0\\
+\dpd{\sigma_{13}}{x_1}+\dpd{\sigma_{23}}{x_2}+\dpd{\sigma_{33}}{x_3}+b_3&=0
+\end{align*}
+}
+\only<2->{
+\vs{-.2cm}
+\begin{equation*}
+\boxed{\sigma_{ji,j}+b_i = 0}
+\end{equation*}
+}
+\item<3-> Equações deformação-deslocamento
+\only<3>{
+\footnotesize
+\begin{align*}
+\epsilon_{11}&=\dpd{u_1}{x_1}\\
+\epsilon_{22}&=\dpd{u_2}{x_2}\\
+\epsilon_{33}&=\dpd{u_3}{x_3}\\
+\epsilon_{12}&=\epsilon_{21}=\dfrac{1}{2}\left(\dpd{u_1}{x_2}+\dpd{u_2}{x_1}\right)\\
+\epsilon_{13}&=\epsilon_{31}=\dfrac{1}{2}\left(\dpd{u_1}{x_3}+\dpd{u_3}{x_1}\right)\\
+\epsilon_{23}&=\epsilon_{32}=\dfrac{1}{2}\left(\dpd{u_2}{x_3}+\dpd{u_3}{x_2}\right)
+\end{align*}
+}
+\only<4->{
+\vs{-.2cm}
+\begin{equation*}
+\boxed{\epsilon_{ij} = \dfrac{1}{2}(u_{i,j} + u_{j,i})}
+\end{equation*}
+}
+\item<5-> Equações constitutivas
+\only<5>{
+\footnotesize
+\begin{align*}
+\sigma_{11}&=\lambda(\epsilon_{11}+\epsilon_{22}+\epsilon_{33})+2\mu\epsilon_{11}\\
+\sigma_{22}&=\lambda(\epsilon_{11}+\epsilon_{22}+\epsilon_{33})+2\mu\epsilon_{22}\\
+\sigma_{33}&=\lambda(\epsilon_{11}+\epsilon_{22}+\epsilon_{33})+2\mu\epsilon_{33}\\
+\sigma_{12}&=\sigma_{21}=2\mu\epsilon_{12}\\
+\sigma_{13}&=\sigma_{13}=2\mu\epsilon_{13}\\
+\sigma_{23}&=\sigma_{23}=2\mu\epsilon_{23}
+\end{align*}
+}
+\only<6->{
+\vs{+.2cm}
+\begin{equation*}
+\boxed{\sigma_{ij}=\lambda\,\epsilon_{kk}\,\delta_{ij}+2\mu\,\epsilon_{ij}}
+\end{equation*}
+}
+\end{itemize}
+\end{block}
+
+\end{frame}
+%------------------------------------------------
+
+\begin{frame}{Modelo matemático}
+
+\begin{block}{Problema elastostático}
+\begin{itemize}
+\item Equação de Navier da elasticidade
+\vs{-.2cm}
+\begin{equation*}
+\boxed{\mu\,u_{i,jj}+(\lambda+\mu)\,u_{j,ij}+b_i=0}
+\end{equation*}
+\pause
+\vs{-.3cm}
+\item Condições de contorno
+\begin{itemize}
+\item Deslocamentos $u_i$ prescritos em $\boundary_u$ (essenciais)
+\item Forças de superfície $t_i=\sigma_{ji}n_j$ prescritas em $\boundary_t$ (naturais)
+\end{itemize}
+\end{itemize}
+\end{block}
+
+\end{frame}
+%------------------------------------------------

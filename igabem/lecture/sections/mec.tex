@@ -1,0 +1,108 @@
+\def\bxi{\ensuremath{\boldsymbol{\xi}}}
+
+%------------------------------------------------
+\section{Modelo de análise}
+%------------------------------------------------
+
+\begin{frame}{Modelo de análise}
+
+\begin{block}{Método dos elementos de contorno (MEC)}
+\begin{itemize}
+\item Equação de equilíbrio $\longrightarrow$ equação integral de contorno
+\vspace{-.2cm}
+\begin{equation*}
+\v{C}(\v{s})\,\v{u}(\v{s})+\Cauchyint[(\v{x})]{\v{T}^*(\v{s},\v{x})\,\v{u}(\v{x})}=\bint[(\v{x})]{\v{U}^*(\v{s},\v{x})\,\v{t}(\v{x})}
+\end{equation*}
+\pause
+\vs{-.4cm}
+\item Contorno é discretizado em elementos $\mc{B}=\{\boundary^e\}$, $\boundary\cong\bigcup\boundary^e$
+\pause
+\item Variáveis interpoladas de conjunto discreto de nós $\mc{N}$
+\pause
+\item Forma de $\boundary^e$
+\begin{itemize}
+\item Subconjunto de nós $\{\mc{N}^e_i\}\subset\mc{N}$, $i=1,2,\ldots,n^e$
+\item Conjunto de funções de forma $\{S^e_i(\bxi)\}$, $\bxi=(\xi_1,\xi_2)$
+\vs{-.2cm}
+\only<4>{
+$$
+\hs{-.4cm}
+\m{x}(\bxi)=\sum_{i=1}^{n^e} S^e_i(\bxi)\,\m{P}^e_i
+$$
+}
+\only<5>{
+$$
+\hs{-.4cm}
+\m{u}(\m{x}(\bxi))=\sum_{i=1}^{n^e} S^e_i(\bxi)\,\m{u}^e_i\qquad
+\m{t}(\m{x}(\bxi))=\sum_{i=1}^{n^e} S^e_i(\bxi)\,\m{t}^e_i
+$$
+}
+\only<6>{
+$$
+\hs{-.8cm}
+\v{u}(\v{x}(\bxi))=
+\begin{bmatrix}
+S^e_1(\bxi)&S^e_2(\bxi)&\ldots&S^e_{n^e}(\bxi)
+\end{bmatrix}
+\begin{bmatrix}
+\v{u}^e_1 & \v{u}^2 & \ldots & \v{u}^e_{n^e}
+\end{bmatrix}^\text{T}=\v{S}^e(\bxi)\,\v{u}^e
+$$
+}
+\only<7->{
+$$
+\hs{-.4cm}
+\v{u}(\v{x}(\bxi))=\v{S}^e(\bxi)\,\v{u}^e\qquad
+\v{t}(\v{x}(\bxi))=\v{S}^e(\bxi)\,\v{t}^e
+$$
+}
+\end{itemize}
+\vs{-.2cm}
+\item<8-> $\mc{N}_i\in\mc{N}$ influencia um subconjunto de elementos $\{\mc{Y}_i^e\}\subset\mc{B}$
+\end{itemize}
+\end{block}
+
+\end{frame}
+%------------------------------------------------
+
+\begin{frame}{Modelo de análise}
+
+\begin{block}{Método dos elementos de contorno (MEC)}
+\begin{itemize}
+\item Equação integral de contorno discreta
+\vs{-.2cm}
+$$
+\v{C}(\v{s})\,\v{S}^s(\bxi^s)\,\v{u}^s + \sum_{e=1}^{|\mc{B}|}\v{H}^e(\v{s},\v{x})\,\v{u}^e = \sum_{e=1}^{|\mc{B}|}\v{G}^e(\v{s},\v{x})\,\v{t}^e
+$$
+\pause
+\vs{-.2cm}
+\item Matrizes de influência de $\boundary^e$
+\vs{-.2cm}
+\begin{align*}
+\v{H}^e(\v{s},\v{x})&=\aCauchyint[(\v{x})]{e}{\v{T}^*(\v{s},\v{x})\,\v{S}^e(\bxi)}\\
+\v{G}^e(\v{s},\v{x})&=\abint[(\v{x})]{e}{\v{U}^*(\v{s},\v{x})\,\v{S}^e(\bxi)}
+\end{align*}
+\pause
+\vs{-.4cm}
+\item Para $|\mc{N}|$ pontos de colocação:
+\vs{-.2cm}
+$$
+\v{H}\,\v{U} = \v{G}\,\v{T}
+$$
+\end{itemize}
+\end{block}
+
+\end{frame}
+%------------------------------------------------
+
+\begin{frame}{Modelo de análise}
+
+\begin{block}{Exemplos (MATLAB)}
+\begin{itemize}
+\item Malha de triângulos
+\item Malha de elementos curvos
+\end{itemize}
+\end{block}
+
+\end{frame}
+%------------------------------------------------

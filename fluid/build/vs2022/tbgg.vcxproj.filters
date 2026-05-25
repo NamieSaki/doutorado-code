@@ -1,0 +1,170 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Header Files\rbf">
+      <UniqueIdentifier>{1b69e8b1-63d9-4c09-a95a-4bacd0af6070}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\tbgg">
+      <UniqueIdentifier>{e61b26cd-9640-4215-9531-3a42a2298e16}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\include\PICWindow2.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\PICWindowBase.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\PICWindow3.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\ParticleArray.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\DomainShape.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\Tests.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\TestUtils.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\SolverComponent.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\ParticleEmitter.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\Solver.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\TestSolver.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\TestWindow.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\BoxShape.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\BallShape.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\DomainParticleEmitter.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\PointGenerator.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\TrianglePointGenerator.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\BCCLatticePointGenerator.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\PBSolver.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\PICSolver.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\PICDemos2.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\PICDemosBase.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\PICDemos3.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\GridPointGenerator2.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\GridPointGenerator3.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\rbf\PHS.h">
+      <Filter>Header Files\rbf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\rbf\RBF.h">
+      <Filter>Header Files\rbf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\rbf\PolyBasis.h">
+      <Filter>Header Files\rbf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\HaltonPointGenerator.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\tbgg\TBGG.h">
+      <Filter>Header Files\tbgg</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\tbgg\StencilBase.h">
+      <Filter>Header Files\tbgg</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\rbf\StencilPoints.h">
+      <Filter>Header Files\rbf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\tbgg\CellToFaceStencil.h">
+      <Filter>Header Files\tbgg</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\tbgg\FaceToCellStencil.h">
+      <Filter>Header Files\tbgg</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\tbgg\FaceToParticleStencil.h">
+      <Filter>Header Files\tbgg</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\tbgg\ParticleToFaceStencil.h">
+      <Filter>Header Files\tbgg</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\rbf\DiffOp.h">
+      <Filter>Header Files\rbf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\PICPressureSolver.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\tbgg\WeightMap.h">
+      <Filter>Header Files\tbgg</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\ColorTable.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\Collider.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\tbgg\CellToCellStencil.h">
+      <Filter>Header Files\tbgg</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\tbgg\ControlGrid.h">
+      <Filter>Header Files\tbgg</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\SimpleLog.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\BoundaryDetector.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\src\Main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\src\Solver.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\src\ColorTable.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\src\SimpleLog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

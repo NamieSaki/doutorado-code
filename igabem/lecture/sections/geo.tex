@@ -1,0 +1,92 @@
+%------------------------------------------------
+\section{Modelo geométrico}
+%------------------------------------------------
+
+\begin{frame}{Modelo geométrico}
+
+\begin{block}{Representação de sólidos por fronteira (B-Rep)}
+\begin{itemize}
+\item Modelo: $\mc{M}=(\mc{T},\mc{G},\mc{A})$
+\pause
+\item $\mc{T}$: hierarquia de componentes topológicos
+\begin{itemize}
+\item Sólido
+\item Face
+\item Laço
+\item Aresta
+\item Semi-aresta
+\item Vértice
+\end{itemize}
+\pause
+\item $\mc{G}$: geometria associada a \mc{T}
+\begin{itemize}
+\item Volume do sólido
+\item Retalho de superfície de uma face
+\item Segmento de curva de uma aresta
+\item Posição espacial de um vértice
+\end{itemize}
+\pause
+\item $\mc{A}$: atributos associados a \mc{T} e/ou \mc{G}
+\end{itemize}
+\end{block}
+
+\end{frame}
+%------------------------------------------------
+
+\begin{frame}{Modelo geométrico}
+
+\begin{block}{Formas de representação de superfícies}
+\begin{itemize}
+\item Trimmed NURBS (\href{https://www.rhino3d.com}{Rhino})
+\pause
+\item \textcolor{BurntOrange}{\bf T-splines} (Fusion 360)
+\pause
+\item Superfícies de subdivisão (\href{https://graphics.pixar.com/opensubdiv/overview.html}{Open Subdiv})
+\end{itemize}
+\end{block}
+
+\end{frame}
+%------------------------------------------------
+
+\begin{frame}{Modelo geométrico}
+
+\begin{block}{T-splines}
+\begin{itemize}
+\item T-malha
+\begin{itemize}
+\item Faces quadrangulares
+\item Junções em T
+\item Pontos extraordinários
+\end{itemize}
+\end{itemize}
+\end{block}
+\pause
+\begin{figure}
+\centering
+\includegraphics[scale=1]{T-malha.pdf}
+\end{figure}
+
+\end{frame}
+%------------------------------------------------
+
+%------------------------------------------------
+\section{IGA-MEC usando T-splines}
+%------------------------------------------------
+
+\begin{frame}{IGA-MEC usando T-splines}
+\begin{itemize}
+\item Um nó para cada vértice da T-malha
+\item Elementos derivados da extração de Bézier da T-malha elementar
+$$
+\v{S}^e(\bxi)=\v{C}^e\,\v{B}(\bxi)
+$$
+\vs{-1cm}
+\begin{figure}
+\includegraphics[scale=0.75]{T-malha-estendida.pdf}
+\end{figure}
+\pause
+\item Pontos de colocação: variante de coordenadas de Greville
+\end{itemize}
+
+\end{frame}
+%------------------------------------------------

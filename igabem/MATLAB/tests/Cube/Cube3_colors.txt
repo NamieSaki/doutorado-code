@@ -1,0 +1,15 @@
+# A row specifying the number of elements and colors
+54 10
+
+# A row per color specifying the number of elements with that color
+# followed by the indices of those elements
+6 0 9 18 30 40 45
+6 1 10 19 31 36 46
+6 3 11 21 27 43 47
+6 4 12 20 28 37 48
+6 2 15 23 33 38 51
+6 5 14 24 29 39 49
+6 6 13 26 34 42 52
+6 7 17 22 32 41 50
+5 8 25 35 44 53
+1 16

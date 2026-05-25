@@ -1,0 +1,170 @@
+Using CUDA device 0: NVIDIA GeForce GTX 1060 with Max-Q Design
+**Mesh file: MATLAB\tests\C-GPU\Cube3.txt
+**CPU
+**Starting analysis
+**Computing equation numbers... done (0 ms)
+**Assembling LS... done (106 ms)
+**Applying BCs... done (0 ms)
+**Solving LS... done (1 ms)
+**LS solver succeed (iterations:21 tolerance:7.97648e-07)
+**Saving results... done (0 ms)
+**Analysis is done (elapsed time: 107 ms)
+**GPU
+**Starting analysis
+**Computing equation numbers... done (0 ms)
+**Assembling LS... done (430 ms)
+**Applying BCs... done (0 ms)
+**Solving LS... done (8 ms)
+**LS solver succeed (iterations:23 tolerance:2.93416e-07)
+**Saving results... done (0 ms)
+**Analysis is done (elapsed time: 438 ms)
+**GPU with colors
+**Starting analysis
+**Computing equation numbers... done (0 ms)
+**Assembling LS... done (216 ms)
+**Applying BCs... done (0 ms)
+**Solving LS... done (7 ms)
+**LS solver succeed (iterations:23 tolerance:6.17707e-07)
+**Saving results... done (0 ms)
+**Analysis is done (elapsed time: 223 ms)
+**Mesh file: MATLAB\tests\C-GPU\Cube5.txt
+**CPU
+**Starting analysis
+**Computing equation numbers... done (0 ms)
+**Assembling LS... done (1321 ms)
+**Applying BCs... done (0 ms)
+**Solving LS... done (19 ms)
+**LS solver succeed (iterations:26 tolerance:8.90594e-07)
+**Saving results... done (0 ms)
+**Analysis is done (elapsed time: 1340 ms)
+**GPU
+**Starting analysis
+**Computing equation numbers... done (0 ms)
+**Assembling LS... done (846 ms)
+**Applying BCs... done (0 ms)
+**Solving LS... done (15 ms)
+**LS solver succeed (iterations:28 tolerance:7.74227e-07)
+**Saving results... done (0 ms)
+**Analysis is done (elapsed time: 861 ms)
+**GPU with colors
+**Starting analysis
+**Computing equation numbers... done (0 ms)
+**Assembling LS... done (476 ms)
+**Applying BCs... done (0 ms)
+**Solving LS... done (14 ms)
+**LS solver succeed (iterations:27 tolerance:8.63634e-07)
+**Saving results... done (0 ms)
+**Analysis is done (elapsed time: 490 ms)
+**Mesh file: MATLAB\tests\C-GPU\Cube7.txt
+**CPU
+**Starting analysis
+**Computing equation numbers... done (0 ms)
+**Assembling LS... done (5527 ms)
+**Applying BCs... done (2 ms)
+**Solving LS... done (110 ms)
+**LS solver succeed (iterations:36 tolerance:9.86081e-07)
+**Saving results... done (0 ms)
+**Analysis is done (elapsed time: 5639 ms)
+**GPU
+**Starting analysis
+**Computing equation numbers... done (0 ms)
+**Assembling LS... done (1626 ms)
+**Applying BCs... done (0 ms)
+**Solving LS... done (33 ms)
+**LS solver succeed (iterations:33 tolerance:9.52657e-07)
+**Saving results... done (0 ms)
+**Analysis is done (elapsed time: 1659 ms)
+**GPU with colors
+**Starting analysis
+**Computing equation numbers... done (0 ms)
+**Assembling LS... done (737 ms)
+**Applying BCs... done (0 ms)
+**Solving LS... done (35 ms)
+**LS solver succeed (iterations:34 tolerance:9.06357e-07)
+**Saving results... done (0 ms)
+**Analysis is done (elapsed time: 772 ms)
+**Mesh file: MATLAB\tests\C-GPU\Cube9.txt
+**CPU
+**Starting analysis
+**Computing equation numbers... done (0 ms)
+**Assembling LS... done (15454 ms)
+**Applying BCs... done (7 ms)
+**Solving LS... done (303 ms)
+**LS solver succeed (iterations:38 tolerance:9.99898e-07)
+**Saving results... done (0 ms)
+**Analysis is done (elapsed time: 15764 ms)
+**GPU
+**Starting analysis
+**Computing equation numbers... done (0 ms)
+**Assembling LS... done (2467 ms)
+**Applying BCs... done (0 ms)
+**Solving LS... done (84 ms)
+**LS solver succeed (iterations:42 tolerance:7.18066e-07)
+**Saving results... done (0 ms)
+**Analysis is done (elapsed time: 2551 ms)
+**GPU with colors
+**Starting analysis
+**Computing equation numbers... done (0 ms)
+**Assembling LS... done (1358 ms)
+**Applying BCs... done (0 ms)
+**Solving LS... done (84 ms)
+**LS solver succeed (iterations:42 tolerance:5.72414e-07)
+**Saving results... done (0 ms)
+**Analysis is done (elapsed time: 1442 ms)
+**Mesh file: MATLAB\tests\C-GPU\Cube11.txt
+**CPU
+**Starting analysis
+**Computing equation numbers... done (0 ms)
+**Assembling LS... done (34942 ms)
+**Applying BCs... done (17 ms)
+**Solving LS... done (649 ms)
+**LS solver succeed (iterations:38 tolerance:9.46055e-07)
+**Saving results... done (0 ms)
+**Analysis is done (elapsed time: 35608 ms)
+**GPU
+**Starting analysis
+**Computing equation numbers... done (0 ms)
+**Assembling LS... done (3641 ms)
+**Applying BCs... done (1 ms)
+**Solving LS... done (202 ms)
+**LS solver succeed (iterations:45 tolerance:4.98425e-07)
+**Saving results... done (0 ms)
+**Analysis is done (elapsed time: 3844 ms)
+**GPU with colors
+**Starting analysis
+**Computing equation numbers... done (0 ms)
+**Assembling LS... done (2524 ms)
+**Applying BCs... done (1 ms)
+**Solving LS... done (174 ms)
+**LS solver succeed (iterations:39 tolerance:6.83823e-07)
+**Saving results... done (0 ms)
+**Analysis is done (elapsed time: 2699 ms)
+**Mesh file: MATLAB\tests\C-GPU\Cube13.txt
+**CPU
+**Starting analysis
+**Computing equation numbers... done (0 ms)
+**Assembling LS... done (68204 ms)
+**Applying BCs... done (48 ms)
+**Solving LS... done (1342 ms)
+**LS solver succeed (iterations:42 tolerance:9.54872e-07)
+**Saving results... done (0 ms)
+**Analysis is done (elapsed time: 69594 ms)
+**GPU
+**Starting analysis
+**Computing equation numbers... done (0 ms)
+**Assembling LS... done (4947 ms)
+**Applying BCs... done (1 ms)
+**Solving LS... done (288 ms)
+**LS solver succeed (iterations:42 tolerance:6.2106e-07)
+**Saving results... done (0 ms)
+**Analysis is done (elapsed time: 5236 ms)
+**GPU with colors
+**Starting analysis
+**Computing equation numbers... done (0 ms)
+**Assembling LS... done (4458 ms)
+**Applying BCs... done (1 ms)
+**Solving LS... done (275 ms)
+**LS solver succeed (iterations:41 tolerance:5.81708e-07)
+**Saving results... done (0 ms)
+**Analysis is done (elapsed time: 4734 ms)
+Press any key to exit...

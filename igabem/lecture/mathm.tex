@@ -1,0 +1,63 @@
+
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+
+\newcommand{\R}[1]{\ensuremath{\mathbb{R}^{#1}}}
+\newcommand{\E}[1]{\ensuremath{\mathbb{E}^{#1}}}
+\newcommand{\transp}[1]{\ensuremath{{#1}^{\text{T}}}}
+\newcommand{\domain}{\ensuremath{\Omega}}
+\newcommand{\boundary}{\ensuremath{\Gamma}}
+\newcommand{\neweqn}[2]{
+  \begin{equation}
+    \label{#1}
+    #2
+  \end{equation}
+}
+
+\def\mr#1{\textrm{#1}}
+\def\ms#1{\textsf{#1}}
+\def\mb#1{\textbf{#1}}
+\def\mt#1{\ensuremath{\mathbsf{#1}}}
+\def\mc#1{\ensuremath{\mathcal{#1}}}
+
+\newcommand{\inner}[2]{\ensuremath{#1\boldsymbol{\cdot}#2}}
+\newcommand{\cross}[2]{\ensuremath{#1\boldsymbol{\times}#2}}
+\def\lnabla{\overleftarrow{\nabla}}
+\def\rnabla{\overrightarrow{\nabla}}
+\def\ltgrad#1{\ensuremath{#1 \lnabla}}
+\def\rtgrad#1{\ensuremath{\rnabla #1}}
+\def\dtgrad#1{\ensuremath{\nabla #1}}
+\def\ltdiv#1{\inner{#1}{\lnabla}}
+\def\rtdiv#1{\inner{\rnabla}{#1}}
+\def\dtdiv#1{\inner{\nabla}{#1}}
+
+\def\Xint#1{\mathchoice
+  {\XXint\displaystyle\textstyle{#1}}%
+  {\XXint\textstyle\scriptstyle{#1}}%
+  {\XXint\scriptstyle\scriptscriptstyle{#1}}%
+  {\XXint\scriptscriptstyle\scriptscriptstyle{#1}}%
+  \!\int}
+\def\XXint#1#2#3{{\setbox0=\hbox{$#1{#2#3}{\int}$}%
+  \vcenter{\hbox{$#2#3$}}\kern-.5\wd0}}
+\def\ddashint{\Xint=}
+\def\dashint{\Xint-}
+
+\newcommand{\dint}[2][]{\int\limits_\Omega #2\,d\Omega#1}
+\newcommand{\adint}[3][]{\int\limits_{\Gamma^{#2}} #3\,d\Gamma#1}
+\newcommand{\bint}[2][]{\int\limits_\Gamma #2\,d\Gamma#1}
+\newcommand{\abint}[3][]{\int\limits_{\Gamma^{#2}} #3\,d\Gamma#1}
+\newcommand{\Cauchyint}[2][]{\dashint\limits_\Gamma #2\,d\Gamma#1}
+\newcommand{\aCauchyint}[3][]{\dashint\limits_{\Gamma^{#2}} #3\,d\Gamma#1}
+\newcommand{\vint}[1]{\int_V #1\,dV}
+\newcommand{\sint}[1]{\int_S #1\,dS}
+\renewcommand{\lim}[2]{\operatornamewithlimits{lim}_{#1\rightarrow#2}}
+
+\def\v#1{\ensuremath{\textbf{#1}}}
+\def\m#1{\mb{#1}}
+\def\t#1{\mt{#1}}
+
+\def\b#1{\ensuremath{\left[#1\right]}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\pd}[2]{\ensuremath{\frac{\partial{#1}}{\partial{#2}}}}
+\newcommand{\dpd}[2]{\ensuremath{\dfrac{\partial{#1}}{\partial{#2}}}}

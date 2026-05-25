@@ -1,0 +1,193 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Beamer Presentation
+% LaTeX Template
+% Version 1.0 (10/11/12)
+%
+% This template has been downloaded from:
+% http://www.LaTeXTemplates.com
+%
+% License:
+% CC BY-NC-SA 3.0 (http://creativecommons.org/licenses/by-nc-sa/3.0/)
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%----------------------------------------------------------------------------------------
+%	PACKAGES AND THEMES
+%----------------------------------------------------------------------------------------
+
+\documentclass[t,xcolor=dvipsnames]{beamer}
+
+\mode<presentation> {
+
+% The Beamer class comes with a number of default slide themes
+% which change the colors and layouts of slides. Below this is a list
+% of all the themes, uncomment each in turn to see what they look like.
+
+%\usetheme{default}
+%\usetheme{AnnArbor}
+%\usetheme{Antibes}
+%\usetheme{Bergen}
+%\usetheme{Berkeley}
+%\usetheme{Berlin}
+%\usetheme{Boadilla}
+%\usetheme{CambridgeUS}
+%\usetheme{Copenhagen}
+%\usetheme{Darmstadt}
+%\usetheme{Dresden}
+%\usetheme{Frankfurt}
+%\usetheme{Goettingen}
+%\usetheme{Hannover}
+%\usetheme{Ilmenau}
+%\usetheme{JuanLesPins}
+%\usetheme{Luebeck}
+\usetheme{Madrid}
+%\usetheme{Malmoe}
+%\usetheme{Marburg}
+%\usetheme{Montpellier}
+%\usetheme{PaloAlto}
+%\usetheme{Pittsburgh}
+%\usetheme{Rochester}
+%\usetheme{Singapore}
+%\usetheme{Szeged}
+%\usetheme{Warsaw}
+
+% As well as themes, the Beamer class has a number of color themes
+% for any slide theme. Uncomment each of these in turn to see how it
+% changes the colors of your current slide theme.
+
+%\usecolortheme{albatross}
+%\usecolortheme{beaver}
+%\usecolortheme{beetle}
+%\usecolortheme{crane}
+%\usecolortheme{dolphin}
+%\usecolortheme{dove}
+%\usecolortheme{fly}
+%\usecolortheme{lily}
+%\usecolortheme{orchid}
+%\usecolortheme{rose}
+%\usecolortheme{seagull}
+%\usecolortheme{seahorse}
+%\usecolortheme{whale}
+%\usecolortheme{wolverine}
+
+%\definecolor{MediumBlue}{HTML}{008080}
+%\usecolortheme[named=MediumBlue]{structure}
+
+\setbeamertemplate{footline} % To remove the footer line in all slides uncomment this line
+%\setbeamertemplate{footline}[page number] % To replace the footer line in all slides with a simple slide count uncomment this line
+
+\setbeamertemplate{navigation symbols}{} % To remove the navigation symbols from the bottom of all slides uncomment this line
+}
+
+\usepackage[round]{natbib}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[english]{babel}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amsfonts,bezier,amstext,amsthm,amssymb}
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{comment}
+\usepackage{multirow, bigstrut}
+\usepackage{float}
+\usepackage{hyperref}
+\usepackage{subcaption}
+\usepackage{array}
+
+\include{mathm}
+
+\graphicspath{{figs}}
+
+\newcommand{\hs}[1]{\hspace{#1}}
+\newcommand{\vs}[1]{\vspace{#1}}
+
+\newcommand{\secref}[1]{Section~\ref{sec:#1}}
+\newcommand{\figref}[1]{Figure~\ref{fig:#1}}
+\newcommand{\eqnref}[1]{Equation~\eqref{eqn:#1}}
+\newcommand{\tabref}[1]{Table~\ref{tab:#1}}
+
+\setbeamerfont{frametitle}{size=\Large}
+\setbeamerfont{title}{size=\LARGE}
+\setbeamerfont{author}{size=\large}
+\setbeamerfont{date}{size=\footnotesize}
+\setbeamerfont{event}{size=\large, series=\bfseries}
+
+\begin{comment}
+\AtBeginSection[] {
+  \begin{frame}
+    \frametitle{Summary}
+    \tableofcontents[currentsection, currentsubsection]
+  \end{frame}
+}
+
+\AtBeginSubsection[] {
+ \begin{frame}
+    \frametitle{Summary}
+    \tableofcontents[currentsection, currentsubsection]
+  \end{frame}
+}
+\end{comment}
+
+%----------------------------------------------------------------------------------------
+%	TITLE PAGE
+%----------------------------------------------------------------------------------------
+\defbeamertemplate*{title page}{customized}[1][] {
+  \centering
+  \vfill
+  {\usebeamerfont{event}SEMINÁRIOS DE COMPUTAÇÃO\par}
+  \vfill
+  \begin{beamercolorbox}
+    [rounded=true, center, shadow=true, ht=3ex, dp=1.5ex]
+    {frametitle}
+  \usebeamerfont{title}\inserttitle\par
+  \end{beamercolorbox}
+  \vfill
+  \usebeamerfont{author}\insertauthor\par
+  \medskip
+  \usebeamerfont{institute}\insertinstitute\par
+  \begin{figure}
+  \includegraphics[scale=0.03]{facom-logo.png}
+  \end{figure}
+  \usebeamerfont{date}\insertdate\par
+}
+
+\title[IGA-BEM]{Análise Isogeométrica com Elementos de Contorno}
+
+\author{Paulo Pagliosa}
+\institute[FACOM--UFMS] {
+  Faculdade de Computação\\
+  Universidade Federal de Mato Grosso do Sul
+}
+\date{Setembro de 2021}
+
+\begin{document}
+
+\def\coverslide {
+  \begin{frame}
+  \titlepage
+  \end{frame}
+}
+
+\def\outline {
+  \begin{frame}
+  \frametitle{Sumário}
+  \tableofcontents
+  \end{frame}
+}	
+
+%----------------------------------------------------------------------------------------
+%	PRESENTATION SLIDES
+%----------------------------------------------------------------------------------------
+
+%%%%%% <Sections> %%%%%%%	
+\coverslide
+\outline
+\include{sections/intro}
+\include{sections/mat}
+\include{sections/mec}
+\include{sections/geo}
+\include{sections/res}
+%%%%%% <\Sections> %%%%%%%
+
+\end{document}

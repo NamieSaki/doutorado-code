@@ -1,0 +1,62 @@
+Using CUDA device 0: NVIDIA GeForce GTX 1060 with Max-Q Design
+**Mesh file: MATLAB\tests\C-GPU\Cube3.txt
+**CPU
+**Starting analysis
+**Computing equation numbers... done (0 ms)
+**Assembling LS... done (33 ms)
+**Applying BCs... done (0 ms)
+**Solving LS... done (1 ms)
+**LS solver succeed (iterations:21 tolerance:9.12396e-07)
+**Saving results... done (0 ms)
+**Analysis is done (elapsed time: 34 ms)
+**Mesh file: MATLAB\tests\C-GPU\Cube5.txt
+**CPU
+**Starting analysis
+**Computing equation numbers... done (0 ms)
+**Assembling LS... done (262 ms)
+**Applying BCs... done (0 ms)
+**Solving LS... done (19 ms)
+**LS solver succeed (iterations:27 tolerance:9.95391e-07)
+**Saving results... done (0 ms)
+**Analysis is done (elapsed time: 281 ms)
+**Mesh file: MATLAB\tests\C-GPU\Cube7.txt
+**CPU
+**Starting analysis
+**Computing equation numbers... done (0 ms)
+**Assembling LS... done (919 ms)
+**Applying BCs... done (2 ms)
+**Solving LS... done (101 ms)
+**LS solver succeed (iterations:33 tolerance:8.86571e-07)
+**Saving results... done (0 ms)
+**Analysis is done (elapsed time: 1022 ms)
+**Mesh file: MATLAB\tests\C-GPU\Cube9.txt
+**CPU
+**Starting analysis
+**Computing equation numbers... done (0 ms)
+**Assembling LS... done (2426 ms)
+**Applying BCs... done (7 ms)
+**Solving LS... done (283 ms)
+**LS solver succeed (iterations:35 tolerance:9.89596e-07)
+**Saving results... done (0 ms)
+**Analysis is done (elapsed time: 2716 ms)
+**Mesh file: MATLAB\tests\C-GPU\Cube11.txt
+**CPU
+**Starting analysis
+**Computing equation numbers... done (0 ms)
+**Assembling LS... done (5257 ms)
+**Applying BCs... done (18 ms)
+**Solving LS... done (660 ms)
+**LS solver succeed (iterations:39 tolerance:7.0533e-07)
+**Saving results... done (0 ms)
+**Analysis is done (elapsed time: 5935 ms)
+**Mesh file: MATLAB\tests\C-GPU\Cube13.txt
+**CPU
+**Starting analysis
+**Computing equation numbers... done (0 ms)
+**Assembling LS... done (10062 ms)
+**Applying BCs... done (46 ms)
+**Solving LS... done (1345 ms)
+**LS solver succeed (iterations:42 tolerance:7.106e-07)
+**Saving results... done (0 ms)
+**Analysis is done (elapsed time: 11453 ms)
+Press any key to exit...

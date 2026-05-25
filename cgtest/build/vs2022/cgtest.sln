@@ -1,0 +1,52 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.29920.165
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "cgtest", "cgtest.vcxproj", "{3466DCAF-2720-42D4-9039-A555C750C07F}"
+	ProjectSection(ProjectDependencies) = postProject
+		{4780518D-AFF4-44A9-BF4B-4329D56FF751} = {4780518D-AFF4-44A9-BF4B-4329D56FF751}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "exercises", "..\..\exercises\build\vs2022\exercises.vcxproj", "{6150A6BE-AD19-4F7B-BBF3-F184E2118FA5}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "cudatest", "..\..\..\cudatest\cudatest.vcxproj", "{2020A920-FE86-4116-88BD-DC01166A2EA0}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "cg", "..\..\..\..\Ds\cg\build\vs2022\cg.vcxproj", "{4780518D-AFF4-44A9-BF4B-4329D56FF751}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "cgcuda", "..\..\..\..\Ds\cgcuda\build\vs2022\cgcuda.vcxproj", "{096DEE5D-8C87-4498-8344-F443F790C7D7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3466DCAF-2720-42D4-9039-A555C750C07F}.Debug|x64.ActiveCfg = Debug|x64
+		{3466DCAF-2720-42D4-9039-A555C750C07F}.Debug|x64.Build.0 = Debug|x64
+		{3466DCAF-2720-42D4-9039-A555C750C07F}.Release|x64.ActiveCfg = Release|x64
+		{3466DCAF-2720-42D4-9039-A555C750C07F}.Release|x64.Build.0 = Release|x64
+		{6150A6BE-AD19-4F7B-BBF3-F184E2118FA5}.Debug|x64.ActiveCfg = Debug|x64
+		{6150A6BE-AD19-4F7B-BBF3-F184E2118FA5}.Debug|x64.Build.0 = Debug|x64
+		{6150A6BE-AD19-4F7B-BBF3-F184E2118FA5}.Release|x64.ActiveCfg = Release|x64
+		{6150A6BE-AD19-4F7B-BBF3-F184E2118FA5}.Release|x64.Build.0 = Release|x64
+		{2020A920-FE86-4116-88BD-DC01166A2EA0}.Debug|x64.ActiveCfg = Debug|x64
+		{2020A920-FE86-4116-88BD-DC01166A2EA0}.Debug|x64.Build.0 = Debug|x64
+		{2020A920-FE86-4116-88BD-DC01166A2EA0}.Release|x64.ActiveCfg = Release|x64
+		{2020A920-FE86-4116-88BD-DC01166A2EA0}.Release|x64.Build.0 = Release|x64
+		{4780518D-AFF4-44A9-BF4B-4329D56FF751}.Debug|x64.ActiveCfg = Debug|x64
+		{4780518D-AFF4-44A9-BF4B-4329D56FF751}.Debug|x64.Build.0 = Debug|x64
+		{4780518D-AFF4-44A9-BF4B-4329D56FF751}.Release|x64.ActiveCfg = Release|x64
+		{4780518D-AFF4-44A9-BF4B-4329D56FF751}.Release|x64.Build.0 = Release|x64
+		{096DEE5D-8C87-4498-8344-F443F790C7D7}.Debug|x64.ActiveCfg = Debug|x64
+		{096DEE5D-8C87-4498-8344-F443F790C7D7}.Debug|x64.Build.0 = Debug|x64
+		{096DEE5D-8C87-4498-8344-F443F790C7D7}.Release|x64.ActiveCfg = Release|x64
+		{096DEE5D-8C87-4498-8344-F443F790C7D7}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C2088E05-6DCB-4F08-8151-E10EAE16F948}
+	EndGlobalSection
+EndGlobal
